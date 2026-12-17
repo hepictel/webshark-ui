@@ -89,7 +89,7 @@
     "shell-quote": "1.12.0",
     "sigstore": "4.1.1",
     "socket.io-parser": "4.2.7",
-    "tar": "7.5.18",
+    "tar": "8.1.9",
     "tmp": "0.2.7",
     "@tootallnate/once": "2.0.1",
     "uuid": "11.1.1",
@@ -102,6 +102,8 @@
     "http-cache-semantics": "4.3.0",
     "postcss-selector-parser": "7.1.6",
     "proxy-addr": "2.0.8",
-    "source-map-js": "1.2.2"
+    "source-map-js": "1.2.2",
+    "css-what": "8.1.0",
+    "cross-spawn": "7.1.2"
   }
 }
